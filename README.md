@@ -1,6 +1,6 @@
 # Drop-in search for Tavily, Exa, Firecrawl, SerpApi and Brave
 
-[SpecStream](https://specstream.ai/?src=gh-dropin) answers the search requests of Tavily, Exa, Firecrawl, SerpApi, Brave, Serper, Perplexity and Bing in each one's own JSON. Keep your client, change its base URL, use a SpecStream key. Every drop-in route runs the fast tier: $1 per 1,000 searches at a 938 ms median.
+[SpecStream](https://specstream.ai/?src=gh-dropin) answers the search requests of Tavily, Exa, Firecrawl, SerpApi, Brave, Serper, Perplexity and Bing in each one's own JSON. Keep your client, change its base URL, use a SpecStream key. Every drop-in route runs the fast tier: $1 per 1,000 searches at a 937 ms median.
 
 | You use | Set the base URL to | Request | Key goes in |
 |---|---|---|---|
